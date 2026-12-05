@@ -1,10 +1,138 @@
 <?xml version="1.0" encoding="utf-8"?>
-<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:app="http://schemas.android.com/apk/res-auto"
     xmlns:tools="http://schemas.android.com/tools"
     android:id="@+id/main"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    tools:context=".SearchActivity">
+    tools:context=".SearchActivity"
+    android:background="@color/screen_background"
+    android:orientation="vertical">
 
-</androidx.constraintlayout.widget.ConstraintLayout>
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:gravity="center_vertical"
+        android:padding="4dp"
+        android:layout_marginBottom="16dp">
+
+
+        <TextView style="@style/TitleTextStyle"
+            android:layout_width="wrap_content"
+            android:layout_height="match_parent"
+            android:layout_gravity="start"
+            android:text="@string/search"
+            android:textColor="@color/text_color"
+            android:gravity="center_vertical"
+            android:paddingStart="12dp"/>
+    </LinearLayout>
+<LinearLayout
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:paddingStart="12dp"
+    android:paddingEnd="12dp">
+    <FrameLayout
+        android:layout_width="match_parent"
+        android:layout_height="36dp">
+
+        <EditText
+            android:id="@+id/input_search_text"
+            android:layout_width="match_parent"
+            android:layout_height="36dp"
+            android:inputType="text"
+            android:background="@color/searchbar_background"
+            android:fontFamily="@font/ys_display_regular"
+            android:hint="@string/search"
+            android:maxLines="1"
+            android:paddingLeft="36dp"
+            android:textColorHint="@color/searchbar_text"
+            android:textSize="16sp"
+            tools:ignore="TouchTargetSizeCheck">
+        </EditText>
+
+        <ImageView
+            android:layout_width="20dp"
+            android:layout_height="20dp"
+            android:src="@drawable/light_mode_search"
+            android:layout_gravity="start|center_vertical"
+            android:layout_marginStart="12dp"
+            app:tint="@color/searchbar_text">
+        </ImageView>
+        <ImageView
+            android:id="@+id/clear_icon"
+            android:layout_width="wrap_content"
+            android:layout_height="match_parent"
+            android:layout_gravity="right"
+            android:src="@drawable/light_mode_clear"
+            android:paddingRight="10dp"
+            app:tint="@color/searchbar_text"
+            android:visibility="gone">
+        </ImageView>
+
+    </FrameLayout>
+
+</LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1">
+    </LinearLayout>
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:background="@color/yp_light_gray">
+    </View>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="56dp">
+
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:gravity="center"
+            android:text="@string/search"
+            android:textSize="12sp"
+            android:textColor="@color/yp_blue"
+            android:fontFamily="@font/ys_display_regular"
+            android:drawableTop="@drawable/light_mode_search"
+            android:drawableTint="@color/yp_blue"
+            android:drawablePadding="-6dp"
+            android:background="?attr/selectableItemBackgroundBorderless"
+            android:paddingTop="8dp" />
+
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:gravity="center"
+            android:text="@string/library"
+            android:textSize="12sp"
+            android:fontFamily="@font/ys_display_regular"
+            android:textColor="@color/menu_bottom"
+            android:drawableTop="@drawable/light_mode_library"
+            android:drawableTint="@color/menu_bottom"
+            android:drawablePadding="-6dp"
+            android:background="?attr/selectableItemBackgroundBorderless"
+            android:paddingTop="8dp"/>
+
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:gravity="center"
+            android:text="@string/settings"
+            android:textSize="12sp"
+            android:fontFamily="@font/ys_display_regular"
+            android:textColor="@color/menu_bottom"
+            android:drawableTop="@drawable/light_mode_settings"
+            android:drawableTint="@color/menu_bottom"
+            android:drawablePadding="-6dp"
+            android:background="?attr/selectableItemBackgroundBorderless"
+            android:paddingTop="8dp"/>
+    </LinearLayout>
+
+</LinearLayout>

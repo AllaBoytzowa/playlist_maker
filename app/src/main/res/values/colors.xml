@@ -7,7 +7,7 @@
     <color name="yp_blue_light">#9FBBF3</color>
     <color name="yp_black">#1A1B22</color>
     <color name="yp_gray">#AEAFB4</color>
-
+    <color name="yp_light_gray">#E6E8EB</color>
 
     <color name="main_screen_background">@color/yp_blue</color>
 
@@ -18,4 +18,8 @@
 
     <color name="switch_track_selector">#76EAE0</color>
     <color name="switch_thumb_selector">#00D6C3</color>
+
+    <color name="searchbar_text">@color/yp_gray</color>
+    <color name="menu_bottom">@color/yp_black</color>
+    <color name="searchbar_background">@color/yp_light_gray</color>
 </resources>
