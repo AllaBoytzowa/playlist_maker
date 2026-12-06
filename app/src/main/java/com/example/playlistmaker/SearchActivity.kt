@@ -12,6 +12,14 @@ import androidx.core.view.ViewCompat
 import androidx.core.view.WindowInsetsCompat
 
 class SearchActivity : AppCompatActivity() {
+
+    companion object{
+        const val SEARCH_VALUE = "SEARCH_VALUE"
+        const val SEARCH_DEFAULT_VALUE = ""
+    }
+
+    private var searchInputValue: String = SEARCH_DEFAULT_VALUE
+
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
         enableEdgeToEdge()
@@ -50,6 +58,7 @@ class SearchActivity : AppCompatActivity() {
                 count: Int
             ) {
                 clearButton.visibility = clearButtonVisibility(sequence)
+                searchInputValue = sequence.toString()
                 // TODO дописать логику поиска
             }
 
@@ -66,5 +75,17 @@ class SearchActivity : AppCompatActivity() {
         } else {
             View.VISIBLE
         }
+    }
+
+    override fun onSaveInstanceState(outState: Bundle) {
+        super.onSaveInstanceState(outState)
+        outState.putString(SEARCH_VALUE, searchInputValue)
+    }
+
+    override fun onRestoreInstanceState(savedInstanceState: Bundle) {
+        super.onRestoreInstanceState(savedInstanceState)
+        searchInputValue = savedInstanceState.getString(SEARCH_VALUE, SEARCH_DEFAULT_VALUE)
+        val input = findViewById<EditText>(R.id.input_search_text)
+        input.setText(searchInputValue)
     }
 }
