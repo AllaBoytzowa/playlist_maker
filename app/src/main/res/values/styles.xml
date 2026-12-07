@@ -30,6 +30,7 @@
         <item name="android:textColorHint">@color/searchbar_text</item>
         <item name="android:textColor">@color/yp_black</item>
         <item name="android:paddingLeft">36dp</item>
+        <item name="android:paddingRight">40dp</item>
     </style>
     <style name="SettingsTextMenu">
         <item name="android:layout_width">wrap_content</item>
