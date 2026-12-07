@@ -4,7 +4,6 @@ import android.content.Intent
 import android.os.Bundle
 import android.view.View
 import android.widget.Button
-import android.widget.Toast
 import androidx.activity.enableEdgeToEdge
 import androidx.appcompat.app.AppCompatActivity
 import androidx.core.view.ViewCompat
@@ -18,13 +17,13 @@ class MainActivity : AppCompatActivity() {
         setContentView(R.layout.activity_main)
         val view = findViewById<View>(R.id.main)
 
+        val initialLeft = view.paddingLeft
+        val initialTop = view.paddingTop
+        val initialRight = view.paddingRight
+        val initialBottom = view.paddingBottom
+
         ViewCompat.setOnApplyWindowInsetsListener(view) { v, insets ->
             val systemBars = insets.getInsets(WindowInsetsCompat.Type.systemBars())
-
-            val initialLeft = view.paddingLeft
-            val initialTop = view.paddingTop
-            val initialRight = view.paddingRight
-            val initialBottom = view.paddingBottom
 
             v.setPadding(
                 initialLeft + systemBars.left,
@@ -50,13 +49,11 @@ class MainActivity : AppCompatActivity() {
         searchButton.setOnClickListener(stubSearchButtonClickListener)
 
         libraryButton.setOnClickListener {
-            //Toast.makeText(this@MainActivity, "Нажали на кнопку медиатека", Toast.LENGTH_SHORT).show()
             val displayIntent = Intent(this, LibraryActivity::class.java)
             startActivity(displayIntent)
         }
 
         settingsButton.setOnClickListener {
-            //Toast.makeText(this@MainActivity, "Нажали на кнопку настройки", Toast.LENGTH_SHORT).show()
             val displayIntent = Intent(this, SettingsActivity::class.java)
             startActivity(displayIntent)
         }

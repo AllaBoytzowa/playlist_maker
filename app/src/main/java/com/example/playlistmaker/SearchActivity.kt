@@ -1,15 +1,19 @@
 package com.example.playlistmaker
 
+import android.content.Context
 import android.os.Bundle
 import android.text.Editable
 import android.text.TextWatcher
 import android.view.View
+import android.view.inputmethod.InputMethodManager
+import android.widget.Button
 import android.widget.EditText
 import android.widget.ImageView
 import androidx.activity.enableEdgeToEdge
 import androidx.appcompat.app.AppCompatActivity
 import androidx.core.view.ViewCompat
 import androidx.core.view.WindowInsetsCompat
+import androidx.core.widget.doOnTextChanged
 
 class SearchActivity : AppCompatActivity() {
 
@@ -30,42 +34,26 @@ class SearchActivity : AppCompatActivity() {
             insets
         }
 
+        val backArrow = findViewById<Button>(R.id.back_arrow_button)
+
+        backArrow.setOnClickListener {
+            finish()
+        }
+
         val input = findViewById<EditText>(R.id.input_search_text)
         val clearButton = findViewById<ImageView>(R.id.clear_icon)
 
         clearButton.setOnClickListener {
             input.setText("")
+            val inputMethodManager = getSystemService(Context.INPUT_METHOD_SERVICE) as? InputMethodManager
+            inputMethodManager?.hideSoftInputFromWindow(input.windowToken, 0)
         }
 
-        val textWatcher = object : TextWatcher {
-            override fun afterTextChanged(p0: Editable?) {
-                //empty
-            }
-
-            override fun beforeTextChanged(
-                sequence: CharSequence?,
-                start: Int,
-                before: Int,
-                count: Int
-            ) {
-                //empty
-            }
-
-            override fun onTextChanged(
-                sequence: CharSequence?,
-                start: Int,
-                before: Int,
-                count: Int
-            ) {
-                clearButton.visibility = clearButtonVisibility(sequence)
-                searchInputValue = sequence.toString()
-                // TODO дописать логику поиска
-            }
-
-
+        input.doOnTextChanged { text, start, before, count ->
+            clearButton.visibility = clearButtonVisibility(text)
+            searchInputValue = text.toString()
+            // TODO дописать логику поиска
         }
-
-        input.addTextChangedListener(textWatcher)
     }
 
 

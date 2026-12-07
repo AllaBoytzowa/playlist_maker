@@ -31,6 +31,7 @@ class SettingsActivity : AppCompatActivity() {
 
         shareButton.setOnClickListener {
             val intent = Intent(Intent.ACTION_SEND)
+            intent.type = "text/plain"
             intent.putExtra(Intent.EXTRA_TEXT, getString(R.string.url_android))
             startActivity(Intent.createChooser(intent, getString(R.string.share_app)))
         }
