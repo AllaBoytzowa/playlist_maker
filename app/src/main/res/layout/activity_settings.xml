@@ -36,7 +36,8 @@
 
     <LinearLayout
         android:layout_width="match_parent"
-        android:layout_height="wrap_content">
+        android:layout_height="wrap_content"
+        android:id="@+id/switch_button_line">
 
         <FrameLayout
             style="@style/SettingsFrameLayoutItem">
@@ -45,6 +46,7 @@
                 android:text="@string/dark_theme"/>
 
             <Switch
+                android:id="@+id/switch_button"
                 android:layout_width="48dp"
                 android:layout_height="match_parent"
                 tools:ignore="UseSwitchCompatOrMaterialXml"
@@ -55,7 +57,9 @@
     </LinearLayout>
     <LinearLayout
         android:layout_width="match_parent"
-        android:layout_height="wrap_content">
+        android:layout_height="wrap_content"
+        android:id="@+id/share_app_button">
+
         <FrameLayout
             style="@style/SettingsFrameLayoutItem">
 
@@ -63,14 +67,15 @@
                 android:text="@string/share_app"/>
 
             <Button style="@style/SettingsButton"
-                android:id="@+id/share_app_button"
                 android:contentDescription="@string/share_app"
                 app:icon="@drawable/light_mode_share"/>
         </FrameLayout>
     </LinearLayout>
     <LinearLayout
         android:layout_width="match_parent"
-        android:layout_height="wrap_content">
+        android:layout_height="wrap_content"
+        android:id="@+id/support_button">
+
         <FrameLayout
             style="@style/SettingsFrameLayoutItem">
 
@@ -78,14 +83,14 @@
                 android:text="@string/write_support"/>
 
             <Button style="@style/SettingsButton"
-                android:id="@+id/support_button"
                 android:contentDescription="@string/write_support"
                 app:icon="@drawable/support"/>
         </FrameLayout>
     </LinearLayout>
     <LinearLayout
         android:layout_width="match_parent"
-        android:layout_height="wrap_content">
+        android:layout_height="wrap_content"
+        android:id="@+id/therms_button">
         <FrameLayout
             style="@style/SettingsFrameLayoutItem">
 
@@ -93,7 +98,6 @@
                 android:text="@string/therms"/>
 
             <Button style="@style/SettingsButton"
-                android:id="@+id/therms_button"
                 android:contentDescription="@string/therms"
                 app:icon="@drawable/light_mode_arrow_forward"/>
         </FrameLayout>

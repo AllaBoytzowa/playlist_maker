@@ -4,6 +4,7 @@ import android.content.Intent
 import android.net.Uri
 import android.os.Bundle
 import android.widget.Button
+import android.widget.LinearLayout
 import androidx.activity.enableEdgeToEdge
 import androidx.appcompat.app.AppCompatActivity
 import androidx.core.view.ViewCompat
@@ -27,7 +28,7 @@ class SettingsActivity : AppCompatActivity() {
             finish()
         }
 
-        val shareButton = findViewById<Button>(R.id.share_app_button)
+        val shareButton = findViewById<LinearLayout>(R.id.share_app_button)
 
         shareButton.setOnClickListener {
             val intent = Intent(Intent.ACTION_SEND)
@@ -36,7 +37,7 @@ class SettingsActivity : AppCompatActivity() {
             startActivity(Intent.createChooser(intent, getString(R.string.share_app)))
         }
 
-        val supportButton = findViewById<Button>(R.id.support_button)
+        val supportButton = findViewById<LinearLayout>(R.id.support_button)
 
         supportButton.setOnClickListener {
             val intent = Intent(Intent.ACTION_SENDTO)
@@ -47,7 +48,7 @@ class SettingsActivity : AppCompatActivity() {
             startActivity(intent)
         }
 
-        val thermsButton = findViewById<Button>(R.id.therms_button)
+        val thermsButton = findViewById<LinearLayout>(R.id.therms_button)
 
         thermsButton.setOnClickListener {
 
