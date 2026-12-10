@@ -9,4 +9,9 @@
     <string name="write_support">Написать в поддержку</string>
     <string name="therms">Пользовательское соглашение</string>
     <string name="back_arrow">Назад</string>
+    <string name="mail_title">Сообщение разработчикам и разработчицам приложения Playlist Maker</string>
+    <string name="mail_message">Спасибо разработчикам и разработчицам за крутое приложение!</string>
+    <string name="url_android">https://practicum.yandex.ru/android-developer/</string>
+    <string name="my_email">allaboytzowa@gmail.com</string>
+    <string name="url_offer">https://yandex.ru/legal/practicum_offer/</string>
 </resources>

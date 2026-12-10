@@ -5,7 +5,7 @@
     android:id="@+id/main"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    android:background="@color/white"
+    android:background="@color/screen_background"
     android:orientation="vertical"
     android:padding="@dimen/main_layout_padding">
 
@@ -17,137 +17,89 @@
         android:layout_marginBottom="24dp">
 
         <Button
+            style="@style/SettingsButton"
             android:id="@+id/back_arrow_button"
             android:contentDescription="@string/back_arrow"
-            android:layout_width="48dp"
             android:layout_height="48dp"
-            android:background="@android:color/transparent"
-            android:backgroundTint="@color/white"
             app:icon="@drawable/light_mode_arrow_back"
-            app:iconTint="@color/yp_black" />
+            app:iconTint="@color/text_color" />
 
-        <TextView
+        <TextView style="@style/TitleTextStyle"
             android:layout_width="wrap_content"
-            android:textStyle="bold"
             android:layout_height="match_parent"
             android:layout_gravity="start"
             android:text="@string/settings"
-            android:textColor="@color/yp_black"
-            android:textSize="@dimen/title_text_size"
+            android:textColor="@color/text_color"
             android:gravity="center_vertical"
             android:paddingStart="12dp"/>
     </LinearLayout>
 
     <LinearLayout
         android:layout_width="match_parent"
-        android:layout_height="wrap_content">
+        android:layout_height="wrap_content"
+        android:id="@+id/switch_button_line">
 
         <FrameLayout
-            android:layout_width="match_parent"
-            android:layout_height="61dp"
-            android:paddingLeft="12dp"
-            android:paddingRight="12dp">
+            style="@style/SettingsFrameLayoutItem">
 
-            <TextView
-                android:layout_width="wrap_content"
-                android:layout_height="wrap_content"
-                android:text="@string/dark_theme"
-                android:layout_gravity="center_vertical"
-                android:textColor="@color/black"
-                android:textSize="16sp"/>
+            <TextView style="@style/SettingsTextMenu"
+                android:text="@string/dark_theme"/>
 
             <Switch
+                android:id="@+id/switch_button"
                 android:layout_width="48dp"
                 android:layout_height="match_parent"
                 tools:ignore="UseSwitchCompatOrMaterialXml"
-                android:layout_gravity="end"/>
+                android:layout_gravity="end"
+                app:trackTint="@color/switch_track_selector"
+                app:thumbTint="@color/switch_thumb_selector"/>
         </FrameLayout>
     </LinearLayout>
     <LinearLayout
         android:layout_width="match_parent"
-        android:layout_height="wrap_content">
+        android:layout_height="wrap_content"
+        android:id="@+id/share_app_button">
+
         <FrameLayout
-            android:layout_width="match_parent"
-            android:layout_height="61dp"
-            android:paddingLeft="12dp"
-            android:paddingRight="12dp">
+            style="@style/SettingsFrameLayoutItem">
 
-            <TextView
-                android:layout_width="wrap_content"
-                android:layout_height="wrap_content"
-                android:text="@string/share_app"
-                android:layout_gravity="center_vertical"
-                android:textColor="@color/black"
-                android:textSize="16sp"/>
+            <TextView style="@style/SettingsTextMenu"
+                android:text="@string/share_app"/>
 
-            <Button
+            <Button style="@style/SettingsButton"
                 android:contentDescription="@string/share_app"
-                app:icon="@drawable/light_mode_share"
-                android:layout_width="48dp"
-                android:layout_height="match_parent"
-                android:layout_gravity="end"
-                android:background="@android:color/transparent"
-                android:backgroundTint="@color/white"
-                app:iconTint="@color/yp_gray"
-                app:iconSize="@dimen/button_icon_size"/>
+                app:icon="@drawable/light_mode_share"/>
         </FrameLayout>
     </LinearLayout>
     <LinearLayout
         android:layout_width="match_parent"
-        android:layout_height="wrap_content">
+        android:layout_height="wrap_content"
+        android:id="@+id/support_button">
+
         <FrameLayout
-            android:layout_width="match_parent"
-            android:layout_height="61dp"
-            android:paddingLeft="12dp"
-            android:paddingRight="12dp">
+            style="@style/SettingsFrameLayoutItem">
 
-            <TextView
-                android:layout_width="wrap_content"
-                android:layout_height="wrap_content"
-                android:text="@string/write_support"
-                android:layout_gravity="center_vertical"
-                android:textColor="@color/black"
-                android:textSize="16sp"/>
+            <TextView style="@style/SettingsTextMenu"
+                android:text="@string/write_support"/>
 
-            <Button
+            <Button style="@style/SettingsButton"
                 android:contentDescription="@string/write_support"
-                app:icon="@drawable/support"
-                android:layout_width="48dp"
-                android:layout_height="match_parent"
-                android:layout_gravity="end"
-                android:background="@android:color/transparent"
-                android:backgroundTint="@color/white"
-                app:iconTint="@color/yp_gray"
-                app:iconSize="@dimen/button_icon_size"/>
+                app:icon="@drawable/support"/>
         </FrameLayout>
     </LinearLayout>
     <LinearLayout
         android:layout_width="match_parent"
-        android:layout_height="wrap_content">
+        android:layout_height="wrap_content"
+        android:id="@+id/therms_button">
         <FrameLayout
-            android:layout_width="match_parent"
-            android:layout_height="61dp"
-            android:paddingLeft="12dp"
-            android:paddingRight="12dp">
+            style="@style/SettingsFrameLayoutItem">
 
-            <TextView
-                android:layout_width="wrap_content"
-                android:layout_height="wrap_content"
-                android:text="@string/therms"
-                android:layout_gravity="center_vertical"
-                android:textColor="@color/black"
-                android:textSize="16sp"/>
+            <TextView style="@style/SettingsTextMenu"
+                android:text="@string/therms"/>
 
-            <Button
+            <Button style="@style/SettingsButton"
                 android:contentDescription="@string/therms"
-                app:icon="@drawable/light_mode_arrow_forward"
-                android:layout_width="48dp"
-                android:layout_height="match_parent"
-                android:layout_gravity="end"
-                android:background="@android:color/transparent"
-                android:backgroundTint="@color/white"
-                app:iconTint="@color/yp_gray"
-                app:iconSize="@dimen/button_icon_size"/>
+                app:icon="@drawable/light_mode_arrow_forward"/>
         </FrameLayout>
     </LinearLayout>
 
