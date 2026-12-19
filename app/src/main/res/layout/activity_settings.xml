@@ -68,6 +68,7 @@
 
             <Button style="@style/SettingsButton"
                 android:contentDescription="@string/share_app"
+                android:clickable="false"
                 app:icon="@drawable/light_mode_share"/>
         </FrameLayout>
     </LinearLayout>
@@ -84,6 +85,7 @@
 
             <Button style="@style/SettingsButton"
                 android:contentDescription="@string/write_support"
+                android:clickable="false"
                 app:icon="@drawable/support"/>
         </FrameLayout>
     </LinearLayout>
@@ -99,6 +101,7 @@
 
             <Button style="@style/SettingsButton"
                 android:contentDescription="@string/therms"
+                android:clickable="false"
                 app:icon="@drawable/light_mode_arrow_forward"/>
         </FrameLayout>
     </LinearLayout>
