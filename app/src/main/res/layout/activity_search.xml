@@ -38,8 +38,8 @@
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:paddingStart="16dp"
-        android:paddingEnd="16dp"
         android:paddingTop="8dp"
+        android:paddingEnd="16dp"
         android:paddingBottom="8dp">
 
         <FrameLayout
@@ -55,7 +55,7 @@
                 android:hint="@string/search"
                 android:inputType="text"
                 android:maxLines="1"
-                tools:ignore="TouchTargetSizeCheck"/>
+                tools:ignore="TouchTargetSizeCheck" />
 
             <ImageView
                 android:layout_width="14dp"
@@ -63,7 +63,7 @@
                 android:layout_gravity="start|center_vertical"
                 android:layout_marginStart="12dp"
                 android:src="@drawable/search_icon"
-                app:tint="@color/searchbar_text"/>
+                app:tint="@color/searchbar_text" />
 
             <ImageView
                 android:id="@+id/clear_icon"
@@ -73,10 +73,52 @@
                 android:paddingRight="14dp"
                 android:src="@drawable/clear_icon"
                 android:visibility="gone"
-                app:tint="@color/searchbar_text"/>
+                app:tint="@color/searchbar_text" />
 
         </FrameLayout>
 
     </LinearLayout>
 
-</LinearLayout>
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <LinearLayout style="@style/SearchItemContainer">
+
+            <ImageView style="@style/SearchItemPoster"
+                android:id="@+id/poster" />
+
+            <LinearLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:orientation="vertical"
+                >
+
+                <TextView
+                    style="@style/SearchItemSongName"
+                    android:id="@+id/songName"
+                    android:text="Yesterday (Remastered 2009)" />
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal">
+
+                    <TextView
+                        style="@style/SearchItemSingerAndTime"
+                        android:id="@+id/singerName"
+                        android:text="The Beatles • 2:55" />
+                </LinearLayout>
+
+
+            </LinearLayout>
+
+            <Button
+                style="@style/ArrowRight"
+                android:layout_gravity="end"
+                android:clickable="false"
+                app:icon="@drawable/arrow_right" />
+        </LinearLayout>
+
+    </LinearLayout>

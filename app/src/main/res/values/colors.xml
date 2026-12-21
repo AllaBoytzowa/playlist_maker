@@ -22,4 +22,6 @@
     <color name="searchbar_text">@color/yp_gray</color>
     <color name="menu_bottom">@color/yp_black</color>
     <color name="searchbar_background">@color/yp_light_gray</color>
+
+    <color name="grey_to_white">@color/yp_gray</color>
 </resources>
