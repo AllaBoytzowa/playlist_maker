@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<LinearLayout style="@style/SearchItemContainer"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <ImageView style="@style/SearchItemPoster"
+        android:id="@+id/poster" />
+
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:orientation="vertical"
+        >
+
+        <TextView
+            style="@style/SearchItemSongName"
+            android:id="@+id/songName"
+            android:text="Yesterday (Remastered 2009)" />
+
+        <LinearLayout style="@style/SearchItemSingNameContainer">
+            <TextView
+                style="@style/SearchItemSingerAndTime"
+                android:id="@+id/singerName"
+                android:text="The Beatles" />
+            <TextView
+                style="@style/SearchItemSingerAndTime"
+                android:text=" ● " />
+            <TextView
+                style="@style/SearchItemSingerAndTime"
+                android:id="@+id/songTime"
+                android:text="2:55" />
+        </LinearLayout>
+
+
+    </LinearLayout>
+
+    <Button
+        style="@style/ArrowRight"
+        android:layout_gravity="end"
+        android:clickable="false"
+        app:icon="@drawable/arrow_right" />
+</LinearLayout>
