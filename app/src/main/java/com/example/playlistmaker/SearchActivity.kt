@@ -12,8 +12,9 @@ import androidx.appcompat.app.AppCompatActivity
 import androidx.core.view.ViewCompat
 import androidx.core.view.WindowInsetsCompat
 import androidx.core.widget.doOnTextChanged
-import com.bumptech.glide.Glide
+import androidx.recyclerview.widget.RecyclerView
 import com.example.playlistmaker.models.Track
+import com.example.playlistmaker.song.SongAdapter
 
 class SearchActivity : AppCompatActivity() {
 
@@ -64,12 +65,9 @@ class SearchActivity : AppCompatActivity() {
             // TODO дописать логику поиска
         }
 
-        val imageView =  findViewById<ImageView>(R.id.poster)
-
-        Glide
-            .with(this)
-            .load("https://is5-ssl.mzstatic.com/image/thumb/Music115/v4/7b/58/c2/7b58c21a-2b51-2bb2-e59a-9bb9b96ad8c3/00602567924166.rgb.jpg/100x100bb.jpg")
-            .into(imageView)
+        val songAdapter = SongAdapter(trackList)
+        val rvSong = findViewById<RecyclerView>(R.id.rvSongs)
+        rvSong.adapter = songAdapter
     }
 
 
