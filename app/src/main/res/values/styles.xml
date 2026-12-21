@@ -87,9 +87,14 @@
         <item name="android:maxLines">1</item>
         <item name="android:ellipsize">end</item>
     </style>
+    <style name="SearchItemSingNameContainer">
+        <item name="android:orientation">horizontal</item>
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+    </style>
     <style name="SearchItemSingerAndTime">
         <item name="android:layout_width">wrap_content</item>
-        <item name="android:layout_height">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
         <item name="android:textColor">@color/grey_to_white</item>
         <item name="android:textSize">11sp</item>
         <item name="fontFamily">@font/ys_display_regular</item>
@@ -97,6 +102,7 @@
         <item name="android:singleLine">true</item>
         <item name="android:maxLines">1</item>
         <item name="android:ellipsize">end</item>
+        <item name="android:maxWidth">200dp</item>
     </style>
     <style name="ArrowRight">
         <item name="android:layout_width">48dp</item>
